@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>并网调度协议 - 页面平铺</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+</head>
+<body class="bg-neutral-100 min-h-screen p-6">
+  <div class="max-w-[1500px] mx-auto">
+    <div class="mb-4 flex items-center justify-between">
+      <h1 class="text-lg font-semibold text-neutral-800">并网调度协议原型（网格平铺）</h1>
+      <span class="text-sm text-neutral-500">主页面 / 人像面拍摄 / 国徽面拍摄 / OCR结果页</span>
+    </div>
+
+    <div class="grid [grid-template-columns:repeat(auto-fit,minmax(460px,1fr))] gap-8">
+      <article class="flex flex-col items-center min-w-0">
+        <p class="text-sm font-medium text-neutral-600 mb-2">页面1：并网信息（主页面）</p>
+        <main class="w-[430px] h-[932px] bg-black rounded-[52px] p-[10px] shadow-2xl">
+          <section class="w-full h-full bg-[#f7f7f7] rounded-[42px] overflow-hidden relative">
+            <header class="h-12 px-7 flex items-center justify-between text-sm text-black">
+              <span class="font-semibold">15:40</span>
+              <div class="flex items-center gap-2 text-xs">
+                <i class="fa-solid fa-signal"></i><i class="fa-solid fa-wifi"></i><i class="fa-solid fa-battery-full"></i>
+              </div>
+            </header>
+            <div class="h-[calc(100%-48px)] overflow-y-auto pb-28">
+              <div class="bg-white px-4 py-3 border-b border-neutral-200 sticky top-0">
+                <div class="flex items-center justify-center relative">
+                  <button class="absolute left-0 text-lg text-neutral-700"><i class="fa-solid fa-angle-left"></i></button>
+                  <h2 class="text-[30px] leading-none font-medium">并网信息</h2>
+                </div>
+              </div>
+              <section class="mt-2 bg-white border-y border-neutral-200">
+                <div class="px-4 py-3 border-b border-neutral-100 flex items-center justify-between"><p class="text-[15px] font-medium">购售电合同年限</p><p class="text-[22px] font-semibold">5</p></div>
+                <div class="px-4 py-3 border-b border-neutral-100 flex items-center justify-between"><p class="text-[15px] font-medium">合同安装容量类型</p><p class="text-[18px]">交流 <i class="fa-solid fa-angle-right text-neutral-400 ml-1"></i></p></div>
+                <div class="px-4 py-3 border-b border-neutral-100 flex items-center justify-between"><p class="text-[15px] font-medium">购售电合同安装容量(KW)</p><p class="text-[22px] font-semibold">23</p></div>
+              </section>
+              <section class="mt-3 bg-white border-y border-neutral-200">
+                <div class="px-4 py-2 border-b border-neutral-100 bg-neutral-50"><h3 class="text-[15px] font-semibold text-neutral-800">并网调度协议</h3></div>
+                <div class="px-4 py-3 border-b border-neutral-100">
+                  <label class="text-[15px] font-medium block mb-2">并网调度协议是否由法人签署<span class="text-red-500 ml-1">*</span></label>
+                  <div class="h-10 rounded-lg bg-neutral-50 border border-neutral-200 px-3 flex items-center justify-between text-[14px] text-neutral-700">否 <i class="fa-solid fa-angle-down text-neutral-400"></i></div>
+                </div>
+                <div class="px-4 py-3">
+                  <div class="rounded-md border-[3px] border-[#ef4444] bg-white overflow-hidden relative">
+                    <div class="h-[52px] border-b border-neutral-200 grid grid-cols-[88px_1fr_52px] items-center">
+                      <span class="text-[16px] text-neutral-800 pl-2">姓名</span>
+                      <span class="text-[18px] leading-none font-semibold text-neutral-900">何观喜</span>
+                      <span></span>
+                    </div>
+                    <div class="h-[52px] grid grid-cols-[88px_1fr_52px] items-center">
+                      <span class="text-[16px] text-neutral-800 pl-2">身份证号</span>
+                      <span class="text-[16px] leading-none font-semibold text-neutral-900 tracking-[0.02em]">450211195603161951</span>
+                      <button class="w-9 h-9 rounded-md border border-[#ef4444] text-[#ef4444] text-xl flex items-center justify-center mr-2"><i class="fa-solid fa-qrcode"></i></button>
+                    </div>
+                  </div>
+                  <div class="mt-2 flex justify-end">
+                    <button class="text-[#e60012] text-[13px] font-semibold"><i class="fa-solid fa-camera-retro"></i> OCR识别</button>
+                  </div>
+                </div>
+              </section>
+              <section class="mt-3 bg-white border-y border-neutral-200 px-4 py-3">
+                <div class="flex items-center justify-between mb-2"><h3 class="text-[16px] font-semibold">并网调度协议影像件</h3><span class="text-[12px] text-neutral-500">支持预览 / 删除 / 重传</span></div>
+                <p class="text-[12px] text-neutral-500 mb-3">文件格式：jpg/png/pdf，单文件不超过20MB</p>
+                <div class="grid grid-cols-3 gap-3">
+                  <article class="text-center"><img src="https://images.pexels.com/photos/614810/pexels-photo-614810.jpeg?auto=compress&cs=tinysrgb&w=300" class="w-full h-24 object-cover rounded-xl border border-neutral-200" alt="头像面"><p class="text-[13px] mt-1">被授权人身份证头像面</p></article>
+                  <article class="text-center"><img src="https://images.pexels.com/photos/7235677/pexels-photo-7235677.jpeg?auto=compress&cs=tinysrgb&w=300" class="w-full h-24 object-cover rounded-xl border border-neutral-200" alt="国徽面"><p class="text-[13px] mt-1">被授权人身份证国徽面</p></article>
+                  <article class="text-center"><img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=300&q=80" class="w-full h-24 object-cover rounded-xl border border-neutral-200" alt="授权委托书"><p class="text-[13px] mt-1">授权委托书</p></article>
+                </div>
+              </section>
+            </div>
+            <footer class="absolute bottom-0 left-0 right-0 bg-white border-t border-neutral-200 px-4 py-3">
+              <button class="w-full h-12 rounded-full bg-[#e60012] text-white text-[24px] font-medium tracking-[0.3em]">保存</button>
+            </footer>
+          </section>
+        </main>
+      </article>
+
+      <article class="flex flex-col items-center min-w-0">
+        <p class="text-sm font-medium text-neutral-600 mb-2">页面2：OCR拍摄（步骤1-人像面）</p>
+        <main class="w-[430px] h-[932px] bg-black rounded-[52px] p-[10px] shadow-2xl">
+          <section class="w-full h-full bg-black rounded-[42px] overflow-hidden">
+            <header class="h-14 px-4 flex items-center justify-between text-white">
+              <button class="text-2xl"><i class="fa-solid fa-xmark"></i></button>
+              <h2 class="text-[16px] font-medium">1/2 人像面拍摄</h2>
+              <span class="w-6"></span>
+            </header>
+            <div class="h-[calc(100%-152px)] relative">
+              <img src="https://images.pexels.com/photos/7235677/pexels-photo-7235677.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="拍摄取景" class="w-full h-full object-cover opacity-85" />
+              <div class="absolute left-1/2 top-1/2 w-[78%] h-[56%] -translate-x-1/2 -translate-y-1/2 border-4 border-white/85"></div>
+              <div class="absolute left-1/2 top-1/2 w-[58%] h-[36%] -translate-x-[6%] -translate-y-[38%] border-2 border-dashed border-white/80"></div>
+              <div class="absolute left-1/2 top-1/2 w-[20%] h-[30%] -translate-x-[152%] -translate-y-[30%] border-2 border-dashed border-white/80"></div>
+              <div class="absolute left-1/2 top-1/2 w-[22%] h-[16%] -translate-x-[22%] translate-y-[72%] border-2 border-dashed border-white/80 rounded-b-[40px]"></div>
+              <div class="absolute left-1/2 top-1/2 w-[22%] h-[16%] translate-x-[58%] translate-y-[72%] border-2 border-dashed border-white/80 rounded-full"></div>
+              <p class="absolute left-7 top-1/2 -translate-y-1/2 text-white text-[34px] font-medium tracking-[0.15em] [writing-mode:vertical-rl]">请拍摄身份证人像面，确保人像和文字清晰</p>
+            </div>
+            <footer class="h-[98px] flex items-center justify-center gap-20">
+              <button class="w-12 h-12 rounded-md overflow-hidden border border-white/50">
+                <img src="https://images.pexels.com/photos/1092671/pexels-photo-1092671.jpeg?auto=compress&cs=tinysrgb&w=120" alt="相册" class="w-full h-full object-cover" />
+              </button>
+              <button class="w-16 h-16 rounded-full border-4 border-white bg-white/25"></button>
+              <span class="w-12"></span>
+            </footer>
+            <div class="h-10 flex items-start justify-center">
+              <div class="w-28 h-1.5 rounded-full bg-white/90"></div>
+            </div>
+          </section>
+        </main>
+      </article>
+
+      <article class="flex flex-col items-center min-w-0">
+        <p class="text-sm font-medium text-neutral-600 mb-2">页面3：OCR拍摄（步骤2-国徽面）</p>
+        <main class="w-[430px] h-[932px] bg-black rounded-[52px] p-[10px] shadow-2xl">
+          <section class="w-full h-full bg-black rounded-[42px] overflow-hidden">
+            <header class="h-14 px-4 flex items-center justify-between text-white">
+              <button class="text-2xl"><i class="fa-solid fa-xmark"></i></button>
+              <h2 class="text-[16px] font-medium">2/2 国徽面拍摄</h2>
+              <span class="w-6"></span>
+            </header>
+            <div class="h-[calc(100%-152px)] relative">
+              <img src="https://images.pexels.com/photos/7235677/pexels-photo-7235677.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="拍摄取景" class="w-full h-full object-cover opacity-85" />
+              <div class="absolute left-1/2 top-1/2 w-[78%] h-[56%] -translate-x-1/2 -translate-y-1/2 border-4 border-white/85"></div>
+              <div class="absolute left-1/2 top-1/2 w-[18%] h-[12%] translate-x-[60%] -translate-y-[58%] border-2 border-dashed border-white/80"></div>
+              <div class="absolute left-1/2 top-1/2 w-[38%] h-[36%] translate-x-[10%] -translate-y-[32%] border-2 border-dashed border-white/80"></div>
+              <div class="absolute left-1/2 top-1/2 w-[18%] h-[38%] -translate-x-[130%] -translate-y-[20%] border-2 border-dashed border-white/80"></div>
+              <p class="absolute left-7 top-1/2 -translate-y-1/2 text-white text-[34px] font-medium tracking-[0.15em] [writing-mode:vertical-rl]">请拍摄身份证国徽面，确保国徽和文字清晰</p>
+            </div>
+            <footer class="h-[98px] flex items-center justify-center gap-20">
+              <button class="w-12 h-12 rounded-md overflow-hidden border border-white/50">
+                <img src="https://images.pexels.com/photos/1092671/pexels-photo-1092671.jpeg?auto=compress&cs=tinysrgb&w=120" alt="相册" class="w-full h-full object-cover" />
+              </button>
+              <button class="w-16 h-16 rounded-full border-4 border-white bg-white/25"></button>
+              <span class="w-12"></span>
+            </footer>
+            <div class="h-10 flex items-start justify-center">
+              <div class="w-28 h-1.5 rounded-full bg-white/90"></div>
+            </div>
+          </section>
+        </main>
+      </article>
+
+      <article class="flex flex-col items-center min-w-0">
+        <p class="text-sm font-medium text-neutral-600 mb-2">页面4：OCR识别结果编辑页</p>
+        <main class="w-[430px] h-[932px] bg-black rounded-[52px] p-[10px] shadow-2xl">
+          <section class="w-full h-full bg-[#f7f7f7] rounded-[42px] overflow-hidden relative">
+            <header class="h-14 bg-white px-4 flex items-center justify-between border-b border-neutral-200">
+              <button class="text-lg text-neutral-700"><i class="fa-solid fa-angle-left"></i></button>
+              <h2 class="text-[17px] font-medium text-neutral-900">OCR识别结果</h2>
+              <span class="w-4"></span>
+            </header>
+            <div class="p-4 space-y-3 pb-28">
+              <div class="bg-white rounded-xl p-3 border border-neutral-200">
+                <p class="text-[13px] text-neutral-500 mb-2">识别图片（人像面）</p>
+                <img src="https://images.pexels.com/photos/7235677/pexels-photo-7235677.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="识别图像" class="w-full h-36 object-cover rounded-lg" />
+              </div>
+              <div class="bg-white rounded-xl p-3 border border-neutral-200">
+                <label class="text-[14px] text-neutral-700 block mb-1">被授权人姓名</label>
+                <div class="w-full h-10 rounded-lg bg-neutral-50 border border-neutral-200 px-3 text-[14px] flex items-center">林晓梦</div>
+              </div>
+              <div class="bg-white rounded-xl p-3 border border-neutral-200">
+                <label class="text-[14px] text-neutral-700 block mb-1">被授权人身份证号</label>
+                <div class="w-full h-10 rounded-lg bg-neutral-50 border border-neutral-200 px-3 text-[14px] flex items-center">42080219910605218X</div>
+              </div>
+              <p class="text-[12px] text-neutral-500 px-1">可手动修正识别内容，确认后自动回填到并网调度协议表单。</p>
+            </div>
+            <footer class="absolute bottom-0 left-0 right-0 px-4 pt-3 pb-5 bg-white border-t border-neutral-200">
+              <button class="w-full h-11 rounded-full bg-[#e60012] text-white text-[16px] font-medium">确认并回填</button>
+            </footer>
+          </section>
+        </main>
+      </article>
+    </div>
+  </div>
+</body>
+</html>
